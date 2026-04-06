@@ -6,11 +6,11 @@ use Illuminate\Http\Request;
 
 class Usercontroller extends Controller
 {
-    function getuser(){
-        return view('user');
+    function userHome(){
+        return view("home");
     }
-    function username($name){
-        return view('getuser',['name'=>$name]);
-    }    
+    function userAbout($name){
+        return view("about",["user"=> $name]);
+    }  
 }
 
