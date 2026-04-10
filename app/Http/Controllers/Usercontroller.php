@@ -6,11 +6,13 @@ use Illuminate\Http\Request;
 
 class Usercontroller extends Controller
 {
-    function userHome(){
-        return view("home");
-    }
-    function userAbout($name){
-        return view("about",["user"=> $name]);
-    }  
+    function addUser(Request $req){
+      echo $req->username;
+      echo "<br>";
+      echo $req->email;
+      echo "<br>";
+      echo $req->city;
+      echo "<br>";
+    } 
 }
 

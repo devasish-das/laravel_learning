@@ -6,17 +6,13 @@ use App\Http\Controllers\Usercontroller;
 Route::get('/', function () {
     return view('welcome');
 });
+Route::view('user-form','user-form');
+Route::post('adduser',[Usercontroller::class,'addUser']);
 
 // This also works but 
 // Route::view('/home','home');
-Route::view('/about','about');
-Route::view('home','home');
-
-Route::get('user-home',[Usercontroller::class,'userHome']);
-Route::get('user-about/{name}',[Usercontroller::class,'userAbout']);
-//redirect route
-// Route::redirect('home','/');
-
+// Route::view('/about','about');
+// Route::view('home','home');
 
 // Route::get('/about/{name}', function($name){
    
